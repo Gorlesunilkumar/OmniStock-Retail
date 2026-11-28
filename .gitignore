@@ -1,0 +1,29 @@
+
+# Eclipse workspace
+.metadata/
+.settings/
+.classpath
+.project
+
+# Maven
+**/target/
+
+# ZIP archives
+*.zip
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+**/application-local.properties
+**/application-prod.properties
+**/secrets*.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
